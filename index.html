@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="calculator">
+        <input type="text" class="calculator-screen" id="display" readonly>
+        <div class="calculator-keys" id="keys">
+            <button onclick="clearScreen()" class="key-clear">C</button>
+            <button onclick="divide()" class="key-operator">/</button>
+            <button onclick="multiply()" class="key-operator">*</button>
+            <button onclick="subtract()" class="key-operator">-</button>
+            <button onclick="appendNumber('7')" class="key-number">7</button>
+            <button onclick="appendNumber('8')" class="key-number">8</button>
+            <button onclick="appendNumber('9')" class="key-number">9</button>
+            <button onclick="add('+')" class="key-operator">+</button> 
+            <button onclick="appendNumber('4')" class="key-number">4</button>     
+            <button onclick="appendNumber('5')" class="key-number">5</button>
+            <button onclick="appendNumber('6')" class="key-number">6</button>
+            <button onclick="calculate()" class="key-equals">=</button>
+            <button onclick="appendNumber('1')" class="key-number">1</button>
+            <button onclick="appendNumber('2')" class="key-number">2</button>
+            <button onclick="appendNumber('3')" class="key-number">3</button>
+            <button onclick="appendNumber('0')" class="key-number">0</button>
+        </div>
+    </div>
+</body>
+</html>
